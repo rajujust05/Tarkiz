@@ -1,25 +1,16 @@
-Tarkiz
+# Tarkiz
 
-Tarkiz – Focus on What Matters.
+শিডিউল অনুযায়ী ফোন লক করার Android অ্যাপ (সেলফ-কন্ট্রোল টুল)। সালাতের সময়ের জন্য লক সাজেশন দেওয়া আছে।
 
-Tarkiz is a minimalist Android productivity and focus application designed to help users manage their screen time, build discipline, and stay focused on important activities.
+## বিল্ড
+GitHub Actions স্বয়ংক্রিয়ভাবে APK বানায়। Actions ট্যাব → সর্বশেষ রান → Artifacts → `focus-lock-apk`।
 
-Core Features
+## ব্যবহার
+1. APK ইন্সটল করুন।
+2. "অনুমতি দিন" চেপে "অন্য অ্যাপের ওপরে দেখানো" চালু করুন।
+3. শিডিউল যোগ করুন, তারপর "লক সিস্টেম চালু" করুন।
+4. প্রথমে ২ মিনিটের একটা টেস্ট শিডিউল দিয়ে দেখে নিন।
 
-- Scheduled Phone Lock
-- Focus Sessions
-- Salah-Based Focus System
-- Minimalist User Interface
-- Productivity and Discipline
-
-Platform
-
-- Android
-
-Development Status
-
-- Initial Development
-
-Vision
-
-To help people build a disciplined digital lifestyle by reducing unnecessary phone usage and prioritizing meaningful activities.
+## সীমাবদ্ধতা
+- পাওয়ার বাটন দিয়ে ফোন বন্ধ করা বা Safe Mode আটকানো যায় না।
+- জরুরি কলের জন্য ২ মিনিটের বিরতির বাটন আছে।
